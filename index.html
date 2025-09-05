@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Florence Libby Coles — Portfolio</title>
+    <meta name="description" content="The professional portfolio of Florence Libby Coles." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#home">Skip to content</a>
+
+    <header class="site-header" role="banner">
+      <div class="container header-inner">
+        <div class="brand">
+          <a href="#home" class="brand-link" aria-label="Go to home">
+            <span class="brand-mark" aria-hidden="true">FLC</span>
+          </a>
+        </div>
+        <nav class="site-nav" aria-label="Primary">
+          <button class="nav-toggle" aria-expanded="false" aria-controls="navigation">Menu</button>
+          <ul id="navigation" class="nav-list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#hobbies">Hobbies</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="home" class="hero" role="main">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <p></p>
+          <p class="eyebrow">Portfolio</p>
+          <h1>
+            <span class="highlight">Florence Libby Coles</span>
+          </h1>
+          <p class="lead">Welcome to my personal portfolio. I am a dedicated professional focused on producing thoughtful, high‑quality work.</p>
+          <div class="hero-actions">
+            <a class="button ghost" href="#contact">Get in Touch</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <div class="hero-portrait-wrap">
+            <img src="2.png" alt="Florence Libby Coles" class="hero-portrait" />
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <section id="about" class="section about">
+      <div class="container grid one">
+        <div class="about-media">
+          <div class="portrait" aria-hidden="true"></div>
+        </div>
+        <div class="about-content">
+          <h2>About Me</h2>
+          <p>“I am a student at Caraga State University, currently pursuing a Bachelor of Science in Computer Science (BSCS). My academic journey is focused on developing strong foundations in programming, software development, and problem-solving, while continuously exploring new technologies that enhance efficiency and innovation.</p>
+          <p>I am passionate about applying my knowledge to real-world projects, building practical solutions, and growing as a future IT professional.”</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="hobbies" class="section hobbies">
+      <div class="container">
+        <h2>Hobbies</h2>
+        <div class="card-grid">
+          <article class="card">
+            <div class="card-body">
+              <h3 class="card-title">Programming:</h3>
+              <p class="card-text">“Programming is one of my main interests, as it allows me to continuously learn, experiment, and solve problems in creative ways.
+                 I enjoy writing code to build small projects and explore new technologies, which not only sharpens my skills but also helps me apply classroom knowledge to practical scenarios.”</p>
+            </div>
+            <div class="card-footer">
+                <a href="#" class="card-link" aria-label="Open Hobbies">View details</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-body">
+              <h3 class="card-title">Cooking:</h3>
+              <p class="card-text">“Cooking is another hobby I truly enjoy, as it gives me the opportunity to be creative outside the world of technology. I love trying out new recipes, experimenting with flavors, and preparing meals that can be shared with family and friends. 
+                For me, cooking is both a relaxing activity and a way to connect with others.”</p>
+            </div>
+            <div class="card-footer">
+              <a href="#" class="card-link" aria-label="Open Hobbies">View details</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-body">
+              <h3 class="card-title">Playing Online Games:</h3>
+              <p class="card-text">“In my free time, I also like playing online games. It’s a fun way to relax, but it also teaches me teamwork and strategy. Playing with others helps me build focus and quick thinking while still enjoying my time.”</p>
+            </div>
+            <div class="card-footer">
+              <a href="#" class="card-link" aria-label="Open Hobbies">View details</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>Technical</h3>
+            <ul>
+              <li>Front‑end Development</li>
+              <li>Responsive Design</li>
+              <li>Accessibility</li>
+              <li>Version Control (Git)</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Tools</h3>
+            <ul>
+              <li>HTML & CSS</li>
+              <li>Design Systems</li>
+              <li>Prototyping</li>
+              <li>Documentation</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Professional</h3>
+            <ul>
+              <li>Stakeholder Communication</li>
+              <li>Analytical Thinking</li>
+              <li>Attention to Detail</li>
+              <li>Project Coordination</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <form class="contact-form" action="#" method="post" novalidate>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" required />
+            </div>
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required />
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" placeholder="Write your message here" required></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="button primary">Send Message</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Florence Libby Coles. All rights reserved.</p>
+      </div>
+    </footer>
+
+  </body>
+  </html>
+
+
