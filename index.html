@@ -7,6 +7,7 @@
     <title>Florence Libby Coles — Portfolio</title>
     <meta name="description" content="The professional portfolio of Florence Libby Coles." />
     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@mdi/font/css/materialdesignicons.min.css">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css" />
@@ -29,6 +30,9 @@
             <li><a href="#hobbies">Hobbies</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#contact">Contact</a></li>
+            <li>
+              <button id="theme-toggle" class="button ghost mdi mdi-white-balance-sunny" aria-pressed="false" aria-label="Toggle light mode">Light mode</button>
+            </li>
           </ul>
         </nav>
       </div>
@@ -42,9 +46,10 @@
           <h1>
             <span class="highlight">Florence Libby Coles</span>
           </h1>
-          <p class="lead">Welcome to my personal portfolio. I am a dedicated professional focused on producing thoughtful, high‑quality work.</p>
+          <p class="lead" id="editable-description">Welcome to my personal portfolio. I am a dedicated student focused on producing thoughtful, high‑quality work.</p>
           <div class="hero-actions">
             <a class="button ghost" href="#contact">Get in Touch</a>
+            <button id="edit-toggle" class="button ghost" aria-pressed="false">Edit page</button>
           </div>
         </div>
         <div class="hero-image">
@@ -171,6 +176,7 @@
       </div>
     </footer>
 
+    <script src="script.js"></script>
   </body>
   </html>
 
