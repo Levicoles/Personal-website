@@ -13,6 +13,9 @@
         btn.setAttribute('aria-pressed', String(isLight));
         btn.textContent = isLight ? 'Dark mode' : 'Light mode';
         btn.setAttribute('aria-label', isLight ? 'Switch to dark mode' : 'Switch to light mode');
+        btn.classList.add('mdi');
+        btn.classList.toggle('mdi-weather-night', isLight);
+        btn.classList.toggle('mdi-white-balance-sunny', !isLight);
     };
 
     const preferredIsLight = () => {
